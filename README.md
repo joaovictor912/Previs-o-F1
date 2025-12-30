@@ -16,7 +16,7 @@ Fator de Equipe: Calculado a partir da posição média de classificação de ca
 
   - Veteranos: O fator é calculado com base na sua posição média de classificação na temporada anterior.
 
-  Novatos: O fator é calculado com base na sua posição média de classificação nas corridas já ocorridas na temporada atual (2025).
+  - Novatos: O fator é calculado com base na sua posição média de classificação nas corridas já ocorridas na temporada atual (2025).
 
   Simulação Final: A previsão final para cada piloto é a soma de todos os componentes:
 Tempo Final = Previsão Base + Fator de Equipe + Fator de Piloto + Variação Aleatória Mínima
