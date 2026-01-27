@@ -1,4 +1,4 @@
-# Previs-o-F1
+# Previsao-F1
 # Simulador Preditivo de corrida Fórmula 1
 
 ##  Objetivo do Projeto
